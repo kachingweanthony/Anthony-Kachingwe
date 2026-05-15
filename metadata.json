@@ -1,0 +1,8 @@
+{
+  "name": "UrbanFlow AI",
+  "description": "An intelligent transportation management system optimizing traffic flow through real-time IoT data, predictive analytics, and autonomous fleet monitoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
